@@ -1,0 +1,4 @@
+Flask==3.0.3
+scikit-learn==1.5.1
+python-docx==1.1.2
+pdfminer.six==20240706
